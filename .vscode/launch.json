@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "dart",
+            "request": "launch",
+            "name": "Run on Android phone",
+            "program": "lib/main.dart",
+            "deviceId": "10BFAE1ZFN002B4"
+        }
+    ]
+}
